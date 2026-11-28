@@ -1,3 +1,10 @@
+## Perfil recomendado (15–16 GB de RAM)
+
+Use `run_lowram.ps1` com `rx580-perfiles/live_lowram.txt`.
+Foi o perfil que carregou a cidade numa RX 580 8 GB com 15,4 GB de RAM
+(~1–2 fps). `run_extreme.ps1` é a variante agressiva (640x360),
+experimental e com qualidade visual reduzida.
+
 # Old Wolf — perfis/scripts de baixa RAM (RX 580 / ~15 GB)
 
 Arquivos auxiliares para rodar o fork **Old Wolf** (`bymsec/victory-rx580`, branch `rx580-main-fps`) em máquinas com pouca RAM. **Nenhum arquivo do jogo está incluído.**
