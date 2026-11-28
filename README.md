@@ -1,4 +1,4 @@
-# Old Wolf — perfis/scripts de baixa RAM (RX 580 / ~15 GB)
+# — perfis/scripts de baixa RAM (RX 580 / ~15 GB)
 
 Arquivos auxiliares para rodar o fork **Old Wolf** (`bymsec/victory-rx580`, branch `rx580-main-fps`) em máquinas com pouca RAM. **Nenhum arquivo do jogo está incluído.**
 
